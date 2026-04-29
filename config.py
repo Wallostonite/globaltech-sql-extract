@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 INDUSTRY       = os.getenv("INDUSTRY",       "bootcamp_data")
-LEARNER_SCHEMA = os.getenv("LEARNER_SCHEMA", "lerner05")
+LEARNER_SCHEMA = os.getenv("LEARNER_SCHEMA", "learner05")
 
 PROJECT_ROOT = pathlib.Path(__file__).resolve().parent
 DATA_DIR     = PROJECT_ROOT / "data"
