@@ -5,3 +5,7 @@ __pycache__/
 venv/
 data/*.csv
 .DS_Store
+
+# Local virtual environments
+gt-extract-env/
+*-env/
